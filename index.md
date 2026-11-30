@@ -13,18 +13,22 @@
 
 # For students
 
-## Youtube
+### Youtube
 
 Visit the SWCHS Music [Youtube channel](https://www.youtube.com/@SWCHSMusicDept)
 
-## Key Stage 3
+### Year 7
 
 * [My MADTSHIRTS song and singalong](/madtshirts) <mark>⭐️ New! ⭐️</mark>
+
+
+### Year 8
+
 * [Gaming and Music](https://swchsmusic.gitbook.io/y8-music)
 
-## A level
+### A level
 
-A Level Music induction resources: [click here](/induction).
+A Level Music induction resources: [click here](/induction)
 
 
 
