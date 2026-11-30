@@ -19,7 +19,7 @@ Visit the SWCHS Music [Youtube channel](https://www.youtube.com/@SWCHSMusicDept)
 
 ### Year 7
 
-* [My MADTSHIRTS song and singalong](/madtshirts) ⭐️ New! ⭐️
+* [My MADTSHIRTS song and singalong](/madtshirts) ⭐️ **New!** ⭐️
 
 
 ### Year 8
