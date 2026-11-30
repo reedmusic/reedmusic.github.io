@@ -1,0 +1,84 @@
+---
+title: MADTSHIRTS Singalong
+---
+
+How do we talk and write about music? That's easy! MADTSHIRTS!
+
+Don't you know MADTSHIRTS?
+
+* **M**elody
+* **A**ticulation
+* **D**ynamics
+* **T**exture
+* **S**tructure
+* **H**armony
+* **I**nstrumentation
+* **R**hythm
+* **T**onality
+* **S**onority
+
+---------------
+
+Sing along to the MADTSHIRTS song and listen to all the fun ways we can describe music.
+
+♫ Click the play button below to listen 
+
+
+<audio controls>
+  <source src="MADTSHIRTS.mp3" type="audio/mpeg">
+Your browser does not support the audio element.
+</audio>
+
+
+&#127908; Sing along with the lyrics below!
+
+
+M is for melody  
+Pitch goes up and down, you see  
+A is for articulation  
+Smooth and staccato, that’s for certain
+
+LOUD! Quiet: that’s dynamics  
+That’s what volume means to me  
+How will we remember all these words?  
+That’s why it’s got to be…
+
+*Chorus*  
+Oooh MADTSHIRTS: Life is fun with a MADTSHIRT!  x3
+
+T’s for texture; that’s for sure  
+Is there one layer or are there more?  
+Every song must have a structure  
+Verses, chorus; one after another
+
+Chords, parts: harmony  
+That’s what makes it fun to sing  
+How will we remember all these words?  
+That’s why you’ve got to bring…
+
+*Chorus*
+
+I is for instruments:  
+Djembe drums, metallophones,  
+Singing voices, synthesisers;  
+Genre, style and culture won’t divide us
+
+R! ♫♫♩  
+That’s rhythm!  
+That’s what makes it flow and sway  
+How will we remember all these words?  
+That’s why we’re here to say…
+
+*Chorus*
+
+T is for tonality  
+Major, minor; can’t you see?  
+Makes me happy, makes me sad,  
+Makes me wonder, makes me glad  
+
+S is for sonority  
+That’s technique or quality  
+How will we remember all these words?  
+That’s easy! Sing with me…
+
+*Chorus*
