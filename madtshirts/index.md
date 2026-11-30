@@ -11,7 +11,7 @@ How do we talk and write about music? That's easy! MADTSHIRTS!
 Don't you know MADTSHIRTS?
 
 * **M**elody
-* **A**ticulation
+* **A**rticulation
 * **D**ynamics
 * **T**exture
 * **S**tructure
