@@ -2,6 +2,9 @@
 title: MADTSHIRTS Singalong
 ---
 
+# MADTSHIRTS Singalong
+
+
 How do we talk and write about music? That's easy! MADTSHIRTS!
 
 * [Listen](#audio) to the backing track
