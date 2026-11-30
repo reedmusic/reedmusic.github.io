@@ -13,6 +13,7 @@ How do we talk and write about music? That's easy! MADTSHIRTS!
 
 Don't you know MADTSHIRTS?
 
+
 * **M**elody
 * **A**rticulation
 * **D**ynamics
@@ -42,7 +43,7 @@ Your browser does not support the audio element.
 
 ## Lyrics {#lyrics}
 
-&#127908; Sing along with the lyrics below!
+&#127908; Sing along with the lyrics below! Or [download](Lyrics.docx) the lyrics sheet.
 
 
 M is for melody  
