@@ -4,6 +4,10 @@ title: MADTSHIRTS Singalong
 
 How do we talk and write about music? That's easy! MADTSHIRTS!
 
+* [Listen](#audio) to the backing track
+* [Sing](#lyrics) along to the lyrics
+* [Read](#score) the sheet music!
+
 Don't you know MADTSHIRTS?
 
 * **M**elody
@@ -19,6 +23,8 @@ Don't you know MADTSHIRTS?
 
 ---------------
 
+## Sing {#audio}
+
 Sing along to the MADTSHIRTS song and listen to all the fun ways we can describe music.
 
 ♫ Click the play button below to listen 
@@ -29,6 +35,7 @@ Sing along to the MADTSHIRTS song and listen to all the fun ways we can describe
 Your browser does not support the audio element.
 </audio>
 
+## Lyrics {#lyrics}
 
 &#127908; Sing along with the lyrics below!
 
@@ -82,3 +89,11 @@ How will we remember all these words?
 That’s easy! Sing with me…
 
 *Chorus*
+
+## Sheet music {#score}
+
+<img src="Score1.png" width="85%">
+<img src="Score2.png" width="85%">
+
+
+
