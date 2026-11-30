@@ -13,6 +13,16 @@
 
 # For students
 
+## Youtube
+
+Visit the SWCHS Music [Youtube channel](https://www.youtube.com/@SWCHSMusicDept)
+
+## Key Stage 3
+
+* [Gaming and Music](https://swchsmusic.gitbook.io/y8-music)
+
+## A level
+
 A Level Music induction resources: [click here](/induction).
 
 
