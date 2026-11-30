@@ -19,7 +19,7 @@ Visit the SWCHS Music [Youtube channel](https://www.youtube.com/@SWCHSMusicDept)
 
 ## Key Stage 3
 
-* [My MADTSHIRTS song and singalong!](/madtshirts)
+* [My MADTSHIRTS song and singalong](/madtshirts) <mark>⭐️ New! ⭐️</mark>
 * [Gaming and Music](https://swchsmusic.gitbook.io/y8-music)
 
 ## A level
