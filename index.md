@@ -11,47 +11,11 @@
 
 
 
-# Induction 2026
-
-Prospective A Level Music students, please find the Summer preparatory work here:
-
-1. [Worksheet document and introduction](https://github.com/reedmusic/reedmusic.github.io/raw/master/induction/mu/Music%20Preparation.docx)
-2. [MuseScore crash course document](https://github.com/reedmusic/reedmusic.github.io/raw/master/induction/mu/musescore_crash_course.docx)
-3. ['Happy Birthday' MuseScore file](https://github.com/reedmusic/reedmusic.github.io/raw/master/induction/mu/happy_birthday.mscz)
-
-
-<!---
-* [Music Tech lesson project](https://github.com/reedmusic/reedmusic.github.io/raw/master/induction/mt/proj.zip)
---->
-
-<!---
-* &#127908; [Music Technology](/induction/mt) 
---->
-
-
-
-
-
 # For students
 
-* [Academy music library](https://github.com/reedmusic/reedmusic.github.io/tree/master/academy/library)
-<!---    * [Tchaikovsky](https://github.com/reedmusic/reedmusic.github.io/tree/master/academy/library/tchaik)-->
-    * [Vivaldi](https://github.com/reedmusic/reedmusic.github.io/tree/master/academy/library/vivaldi)
+A Level Music induction resources: [click here](/induction).
 
 
-[AL Music](/exercises)
-
-<!--
-* [VIP Studio Sessions](https://swchsmusic.gitbook.io/y8-music/vip-studio-sessions/logging-in)
-* [Sonic Pi lessons](https://ereed.gitbook.io/learn-sonic-pi/faq)
-	* [Lots more ideas](https://sonic-pi.mehackit.org/exercises/en/01-introduction/01-introduction.html)
-
-* [Professional links](links.html)
--->
-
-[Gaming and music lesson](https://swchsmusic.gitbook.io/y8-music/term1a/lesson-1)
-
-<hr>
 
 # For teachers
 
@@ -72,12 +36,6 @@ Prospective A Level Music students, please find the Summer preparatory work here
 
 # For me
 
-* [alors](samples/alors.mp3)
-* [single](samples/single.mp3)
-
-* Assessments
-	* [Assessment Wednesday](assessment25/1.mp3)
-	* [Assessment Thursday](assessment25/2.mp3)
 
 * [Carousel](https://www.carousel-learning.com/)
 * [Cover lessons](https://swchs365.sharepoint.com/sites/SettingCoverforAbsence/Shared%20Documents/Forms/AllItems.aspx)
