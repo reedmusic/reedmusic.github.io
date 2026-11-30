@@ -35,6 +35,8 @@ Sing along to the MADTSHIRTS song and listen to all the fun ways we can describe
 Your browser does not support the audio element.
 </audio>
 
+-----------
+
 ## Lyrics {#lyrics}
 
 &#127908; Sing along with the lyrics below!
@@ -89,6 +91,9 @@ How will we remember all these words?
 That’s easy! Sing with me…
 
 *Chorus*
+
+----------------------
+
 
 ## Sheet music {#score}
 
