@@ -92,8 +92,10 @@ That’s easy! Sing with me…
 
 ## Sheet music {#score}
 
-<img src="Score1.png" width="85%">
-<img src="Score2.png" width="85%">
+[Download](Score.pdf) the music as PDF or read the images below.
+
+<img src="Score1.png">
+<img src="Score2.png">
 
 
 
