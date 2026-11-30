@@ -22,8 +22,8 @@ A Level Music induction resources: [click here](/induction).
 * [Teacher Tools](/teacher-tools)
 
 * Sonic Pi Faculty workshop 2020
-	* Please [contact me](mailto:ereed@swchs.net) for the workshop videos
-	* [Handout](handout.html)
+	* Please [contact me](/contact) for the workshop videos
+	* [Handout](/sonicpi/handout.html)
 
 * Rhythm grids + iconic notation
 	* [New design](iconic/iconicchoices.htm)
