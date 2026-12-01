@@ -11,7 +11,7 @@ How do we talk and write about music? That's easy! MADTSHIRTS!
 * [Sing](#lyrics) along to the lyrics
 * [Read](#score) the sheet music!
 
-Don't you know MADTSHIRTS?
+Don't you know MADTSHIRTS? It's a great way to remember all of the musical elements.
 
 
 * **M**elody
